@@ -6,7 +6,7 @@ import { FaTiktok, FaInstagram, FaArrowRight } from "react-icons/fa";
 const Footer = () => {
   return (
     <div>
-      <footer className="bg-[#5badb1] py-[55px] md:py-[7%] px-7.5">
+      <footer className="bg-[#7BAE74] py-[55px] md:py-[7%] px-7.5">
         <div className="max-w-300 w-full mx-auto lg:px-3.75">
           <div className="flex sm:items-center justify-between flex-col sm:flex-row gap-y-6 w-full">
             <Link href="/">
@@ -139,7 +139,7 @@ const Footer = () => {
 
       <div className="px-7.5 py-6 bg-white">
         <div className="max-w-300 w-full mx-auto md:px-3.75 flex justify-between md:items-center flex-col md:flex-row gap-y-2">
-          <p className="text-[#5badb1] text-xs font-semibold">
+          <p className="text-[#7BAE74] text-xs font-semibold">
             Copyright © 2024 OJAS Play Café |{" "}
             <Link href="#" target="_blank">
               Terms & Conditions
@@ -154,7 +154,7 @@ const Footer = () => {
             </Link>
           </p>
 
-          <p className="text-[#5badb1] text-xs font-semibold">
+          <p className="text-[#7BAE74] text-xs font-semibold">
             <Link href="#" target="_blank">
               Website Agency
             </Link>{" "}

@@ -28,7 +28,7 @@ export default function TestimonialSlider() {
     <section
       className="relative w-full overflow-x-hidden py-[55px] md:py-[7%] px-7.5"
       style={{
-        background: "linear-gradient(180deg, #e3edfa 0%, #ffffff 50%)",
+        background: "linear-gradient(180deg, #F5F0E8 0%, #ffffff 50%)",
       }}
     >
       <div className="max-w-300 mx-auto md:px-7.5 w-full relative">
@@ -51,7 +51,7 @@ export default function TestimonialSlider() {
                   }}
                   className="relative flex flex-col items-center text-center px-4 py-9 max-w-[970px] w-full mx-auto"
                 >
-                  <h3 className="text-3xl md:text-[60px] leading-[0.9] font-normal text-[#b5d2f0] uppercase tracking-[0.01em]">
+                  <h3 className="text-3xl md:text-[60px] leading-[0.9] font-normal text-[#7BAE74] uppercase tracking-[0.01em]">
                     &ldquo;{t.quote}&rdquo;
                   </h3>
 
@@ -64,7 +64,7 @@ export default function TestimonialSlider() {
                     />
                   </div>
 
-                  <p className="text-lg md:text-2xl font-semibold text-[#b5d2f0] mb-7.5">
+                  <p className="text-lg md:text-2xl font-semibold text-[#4A7A42] mb-7.5">
                     {t.author}
                   </p>
                 </div>
@@ -80,12 +80,12 @@ export default function TestimonialSlider() {
         .testimonial-swiper .swiper-pagination-bullet {
           width: 20px;
           height: 20px;
-          background: #c0e1d7;
+          background: #dcebd7;
           opacity: 1;
           transition: all 0.3s ease;
         }
         .testimonial-swiper .swiper-pagination-bullet-active {
-          background: #5badb1;
+          background: #7BAE74;
           opacity: 1;
           transform: scale(1.1);
         }

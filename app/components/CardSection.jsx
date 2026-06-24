@@ -4,28 +4,28 @@ import { FaArrowRight } from "react-icons/fa";
 const cards = [
   {
     title: "Play Sessions",
-    bgColor: "#e3edfa",
+    bgColor: "#F5F0E8",
     bgImage: "/assets/home-box-1.png",
     bubble: "/assets/yellow-bubble.png",
     price: "£9.50",
   },
   {
     title: "Party Time!",
-    bgColor: "#f9e9f3",
+    bgColor: "#EDE3D0",
     bgImage: "/assets/home-box-2.png",
     bubble: "/assets/green-bubble.png",
     price: "£350",
   },
   {
     title: "OJAS CafÉ",
-    bgColor: "#ffefdc",
+    bgColor: "#dcebd7",
     bgImage: "/assets/home-box-3.png",
   },
 ];
 
 const CardSection = () => {
   return (
-    <section className="bg-[#5badb1] w-full px-7.5 py-[7%] -mt-2 relative z-20">
+    <section className="bg-[#7BAE74] w-full px-7.5 py-[7%] -mt-2 relative z-20">
       <div className="max-w-300 mx-auto grid grid-cols-1 md:grid-cols-3 gap-y-7.5">
         {cards.map((card, index) => (
           <div
@@ -40,13 +40,13 @@ const CardSection = () => {
             }}
           >
             <div className="pt-7.5 px-7.5 pb-[90%] flex flex-col">
-              <h3 className="text-[#5badb1] text-[60px] leading-[0.9] font-normal uppercase tracking-[0.01em]">
+              <h3 className="text-[#4A7A42] text-[60px] leading-[0.9] font-normal uppercase tracking-[0.01em]">
                 {card.title}
               </h3>
 
               {card.price && (
                 <div
-                  className="absolute right-7.5 top-[35%] text-[#5badb1] text-[32px] leading-[0.9em] flex items-center justify-center w-33.25 h-33.25 text-center"
+                  className="absolute right-7.5 top-[35%] text-[#4A7A42] text-[32px] leading-[0.9em] flex items-center justify-center w-33.25 h-33.25 text-center"
                   style={{
                     backgroundImage: `url(${card.bubble})`,
                     backgroundSize: "contain",
