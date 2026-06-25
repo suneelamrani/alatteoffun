@@ -30,7 +30,7 @@ const Footer = () => {
               <p className="text-lg lg:text-2xl mb-4 text-white font-semibold">
                 <Link href="tel:07566 260 651">07566 260 651</Link>
                 <br />
-                <Link href="mailto:hello@ashfordhale.co.uk">
+                <Link href="mailto:hello@latteoffun.co.uk">
                   hello@ashfordhale.co.uk
                 </Link>
               </p>
@@ -140,7 +140,7 @@ const Footer = () => {
       <div className="px-7.5 py-6 bg-white">
         <div className="max-w-300 w-full mx-auto md:px-3.75 flex justify-between md:items-center flex-col md:flex-row gap-y-2">
           <p className="text-[#7BAE74] text-xs font-semibold">
-            Copyright © 2024 ashford hale Play Café |{" "}
+            Copyright © 2026 latte of fun Play Café |{" "}
             <Link href="#" target="_blank">
               Terms & Conditions
             </Link>{" "}
