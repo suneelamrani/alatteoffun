@@ -17,7 +17,7 @@ const cards = [
     price: "£350",
   },
   {
-    title: "OJAS CafÉ",
+    title: "Ashford hale CafÉ",
     bgColor: "#dcebd7",
     bgImage: "/assets/home-box-3.png",
   },

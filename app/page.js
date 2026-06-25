@@ -88,8 +88,8 @@ export default function Home() {
       <section className="px-7.5 py-[65px] md:py-[7%] bg-[#F5F0E8]">
         <div className="md:px-3.75">
           <div className="flex items-center justify-between flex-wrap mb-9 max-w-[1170px] w-full">
-            <h2 className="text-3xl md:text-[70px] lg:text-[90px] font-normal uppercase tracking-[0.01em] leading-[0.9] text-[#4A7A42] mb-6">
-              ojasplaycafe
+            <h2 className="text-3xl md:text-[60px] font-normal uppercase tracking-[0.01em] leading-[0.9] text-[#4A7A42] mb-6">
+              Ashford hale playcafe
             </h2>
 
             <Link
@@ -118,7 +118,7 @@ export default function Home() {
                 <img
                   src="/assets/insta-1.webp"
                   className="w-full h-full object-cover"
-                  alt="✨ Sneak Peek Alert! ✨I'm so excited to share the first look at Ojas Play Café's shopfront!"
+                  alt="✨ Sneak Peek Alert! ✨I'm so excited to share the first look at ashford hale Play Café's shopfront!"
                 />
               </Link>
             </div>
@@ -128,7 +128,7 @@ export default function Home() {
                 <img
                   src="/assets/insta-2.webp"
                   className="w-full h-full object-cover"
-                  alt="Hello lovely people! I'm truly overwhelmed by the amazing response to Ojas Play Café in Hornchurch!"
+                  alt="Hello lovely people! I'm truly overwhelmed by the amazing response to ashford hale Play Café in Hornchurch!"
                 />
               </Link>
             </div>
@@ -138,7 +138,7 @@ export default function Home() {
                 <img
                   src="/assets/insta-3.webp"
                   className="w-full h-full object-cover"
-                  alt="Exciting News, Hornchurch! Ojas Play Café is opening soon!"
+                  alt="Exciting News, Hornchurch! ashford hale Play Café is opening soon!"
                 />
               </Link>
             </div>
