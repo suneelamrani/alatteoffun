@@ -7,9 +7,9 @@ const Header = () => {
     <div>
       <div className="bg-[#F5F0E8] py-2.5 px-7.5">
         <p className="text-center text-xs font-semibold text-[#333]">
-          We're open 7 days a week. See our
+          We're open 7 days a week. See our{" "}
           <Link href="#" className="underline">
-            session times
+            session times{" "}
           </Link>
           . Booking essential!
         </p>
