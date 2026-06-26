@@ -27,14 +27,7 @@ const Footer = () => {
 
           <div className="flex h-full flex-col md:flex-row gap-y-3">
             <div className="md:w-[40%] px-3.75">
-              <p className="text-lg lg:text-2xl mb-4 text-white font-semibold">
-                <Link href="tel:07566 260 651">07566 260 651</Link>
-                <br />
-                <Link href="mailto:hello@latteoffun.co.uk">
-                  hello@ashfordhale.co.uk
-                </Link>
-              </p>
-
+              
               <p className="text-base text-white font-semibold mb-4">
                 169 High Street, Hornchurch, RM11 3XS
               </p>
