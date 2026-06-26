@@ -85,67 +85,6 @@ export default function Home() {
 
       <About />
 
-      <section className="px-7.5 py-[65px] md:py-[7%] bg-[#F5F0E8]">
-        <div className="md:px-3.75">
-          <div className="flex items-center justify-between flex-wrap mb-9 max-w-[1170px] w-full">
-            <h2 className="text-3xl md:text-[60px] font-normal uppercase tracking-[0.01em] leading-[0.9] text-[#4A7A42] mb-6">
-              latte of fun playcafe
-            </h2>
-
-            <Link
-              href="#"
-              className="text-[#333] text-lg leading-[1.5em] font-semibold w-fit bg-[#f0b5a8] rounded-full flex items-center py-3.75 px-7.25 transition-transform duration-200 hover:scale-105"
-            >
-              <FaInstagram className="mr-2.5" /> Instagram
-            </Link>
-          </div>
-
-          <div className="mb-7.5 py-3 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-7.5">
-            <div className="rounded-[34px] overflow-hidden relative h-[375px]">
-              <Link href="#">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  viewBox="0 0 448 512"
-                  className="w-10.5 h-12 -mt-6 -ml-5 text-white absolute left-1/2 top-1/2"
-                  aria-label="Play"
-                >
-                  <path
-                    fill="currentColor"
-                    d="M424.4 214.7L72.4 6.6C43.8-10.3 0 6.1 0 47.9V464c0 37.5 40.7 60.1 72.4 41.3l352-208c31.4-18.5 31.5-64.1 0-82.6z"
-                  />
-                </svg>
-
-                <img
-                  src="/assets/insta-1.webp"
-                  className="w-full h-full object-cover"
-                  alt="✨ Sneak Peek Alert! ✨I'm so excited to share the first look at latte of fun Play Café's shopfront!"
-                />
-              </Link>
-            </div>
-
-            <div className="rounded-[34px] overflow-hidden relative h-[375px]">
-              <Link href="#">
-                <img
-                  src="/assets/insta-2.webp"
-                  className="w-full h-full object-cover"
-                  alt="Hello lovely people! I'm truly overwhelmed by the amazing response to latte of fun Play Café in Hornchurch!"
-                />
-              </Link>
-            </div>
-
-            <div className="rounded-[34px] overflow-hidden relative h-[375px]">
-              <Link href="#">
-                <img
-                  src="/assets/insta-3.webp"
-                  className="w-full h-full object-cover"
-                  alt="Exciting News, Hornchurch! latte of fun Play Café is opening soon!"
-                />
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
-
       <div className="w-full bg-[#7BAE74]">
         <svg
           xmlns="http://www.w3.org/2000/svg"
@@ -154,7 +93,7 @@ export default function Home() {
           preserveAspectRatio="none"
         >
           <path
-            fill="#ffefdc"
+            fill="#EDE3D0"
             d="M1920,0v15.8c-76.8,7.1-147.9,33.4-208.6,74.2-71.6-48.1-157.7-76.1-250.5-76.1s-178.9,28-250.5,76.1c-71.6-48.1-157.7-76.1-250.5-76.1s-178.9,28-250.5,76.1c-71.6-48.1-157.7-76.1-250.5-76.1s-178.9,28-250.5,76.1C147.9,49.3,76.8,22.9,0,15.8V0h1920Z"
           />
         </svg>
