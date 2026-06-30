@@ -122,9 +122,6 @@ const Footer = () => {
                 Book Now <FaArrowRight className="ml-2.5" />
               </Link>
 
-              <p className="text-white font-semibold text-base py-4 mt-auto">
-                Please note we are a cashless company.
-              </p>
             </div>
           </div>
         </div>
