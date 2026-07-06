@@ -24,7 +24,7 @@ const Hero = () => {
         </p>
 
         <Link
-          href="#"
+          href="https://alatteoffun.touchtakeaway.net/"
           className="text-[#27500A] text-lg leading-[1.5em] mt-7.5 font-semibold bg-[#f0c4de] rounded-full flex items-center py-3.75 px-7.25 transition-transform duration-200 hover:scale-105"
         >
           Book Now <FaArrowRight className="ml-2.5" />

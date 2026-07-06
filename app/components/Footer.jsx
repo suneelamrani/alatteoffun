@@ -28,6 +28,10 @@ const Footer = () => {
           <div className="flex h-full flex-col md:flex-row gap-y-3">
             <div className="md:w-[40%] px-3.75">
               
+              <p className="text-base text-white font-semibold mb-2">
+                07566 260651<br/>
+                Office@alatteoffun.com
+              </p>
               <p className="text-base text-white font-semibold mb-4">
                 169 High Street, Hornchurch, RM11 3XS
               </p>
@@ -47,7 +51,7 @@ const Footer = () => {
               <ul>
                 <li>
                   <Link
-                    href="#"
+                    href="/"
                     className="leading-[1.8em] text-base text-white font-semibold w-full transition-colors duration-300 hover:text-[#c0e1d7]"
                   >
                     Home
@@ -56,7 +60,7 @@ const Footer = () => {
 
                 <li>
                   <Link
-                    href="#"
+                    href="/about"
                     className="leading-[1.8em] text-base text-white font-semibold w-full transition-colors duration-300 hover:text-[#c0e1d7]"
                   >
                     About
@@ -65,7 +69,7 @@ const Footer = () => {
 
                 <li>
                   <Link
-                    href="#"
+                    href="/faq"
                     className="leading-[1.8em] text-base text-white font-semibold w-full transition-colors duration-300 hover:text-[#c0e1d7]"
                   >
                     FAQ
@@ -74,7 +78,7 @@ const Footer = () => {
 
                 <li>
                   <Link
-                    href="#"
+                    href="/contact"
                     className="leading-[1.8em] text-base text-white font-semibold w-full transition-colors duration-300 hover:text-[#c0e1d7]"
                   >
                     Contact
@@ -87,7 +91,7 @@ const Footer = () => {
               <ul>
                 <li>
                   <Link
-                    href="#"
+                    href="/play-sessions"
                     className="leading-[1.8em] text-base text-white font-semibold w-full transition-colors duration-300 hover:text-[#c0e1d7]"
                   >
                     Play Sessions
@@ -96,7 +100,7 @@ const Footer = () => {
 
                 <li>
                   <Link
-                    href="#"
+                    href="/party-time"
                     className="leading-[1.8em] text-base text-white font-semibold w-full transition-colors duration-300 hover:text-[#c0e1d7]"
                   >
                     Party Time
@@ -105,7 +109,7 @@ const Footer = () => {
 
                 <li>
                   <Link
-                    href="#"
+                    href="/cafe"
                     className="leading-[1.8em] text-base text-white font-semibold w-full transition-colors duration-300 hover:text-[#c0e1d7]"
                   >
                     Café
@@ -116,7 +120,7 @@ const Footer = () => {
 
             <div className="md:w-[20%] px-3.75 flex flex-col md:items-center h-full">
               <Link
-                href="#"
+                href="https://alatteoffun.touchtakeaway.net/"
                 className="text-[#333] text-lg leading-[1.5em] w-full font-semibold bg-[#f0c4de] rounded-full flex items-center justify-center py-3.75 px-7.25 transition-transform duration-200 hover:scale-105"
               >
                 Book Now <FaArrowRight className="ml-2.5" />

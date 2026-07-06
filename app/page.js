@@ -1,19 +1,20 @@
 import Link from "next/link";
+import { FaArrowRight } from "react-icons/fa";
+
 import CardSection from "./components/CardSection";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
-
 import JoinTheFun from "./components/JoinTheFun";
-
-import { FaArrowRight, FaInstagram } from "react-icons/fa";
-import TestimonialSlider from "./components/Testimonial";
 import About from "./components/About";
+import TestimonialSlider from "./components/Testimonial";
+
+
 
 import Footer from "./components/Footer";
 
 export default function Home() {
   return (
-    <div>
+    <>
       <Header />
 
       <Hero />
@@ -58,7 +59,7 @@ export default function Home() {
             </div>
 
             <Link
-              href="#"
+              href="https://alatteoffun.touchtakeaway.net/"
               className="text-[#27500A] text-lg leading-[1.5em] font-semibold bg-[#f0c4de] rounded-full flex items-center py-3.75 px-7.25 transition-transform duration-200 hover:scale-105"
             >
               Book Now <FaArrowRight className="ml-2.5" />
@@ -100,6 +101,6 @@ export default function Home() {
       </div>
 
       <Footer />
-    </div>
+    </>
   );
 }
