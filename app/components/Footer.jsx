@@ -27,9 +27,9 @@ const Footer = () => {
 
           <div className="flex h-full flex-col md:flex-row gap-y-3">
             <div className="md:w-[40%] px-3.75">
-              
+
               <p className="text-base text-white font-semibold mb-2">
-                07566 260651<br/>
+                07566 260651<br />
                 Office@alatteoffun.com
               </p>
               <p className="text-base text-white font-semibold mb-4">
@@ -148,15 +148,7 @@ const Footer = () => {
             </Link>
           </p>
 
-          <p className="text-[#7BAE74] text-xs font-semibold">
-            <Link href="#" target="_blank">
-              Website Agency
-            </Link>{" "}
-            |{" "}
-            <Link href="#" target="_blank">
-              Website Agency
-            </Link>
-          </p>
+
         </div>
       </div>
     </div>

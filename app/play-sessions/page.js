@@ -103,7 +103,7 @@ export default function PlaySessionsPage() {
               </div>
               <div className="flex justify-between items-center">
                 <span className="text-[#333] font-bold text-sm md:text-base">Close</span>
-                <span className="text-[#333] font-medium text-sm md:text-base">6:00 PM</span>
+                <span className="text-[#333] font-medium text-sm md:text-base">4:00 PM</span>
               </div>
             </div>
 
@@ -116,7 +116,7 @@ export default function PlaySessionsPage() {
               </div>
               <div className="flex justify-between items-center">
                 <span className="text-[#333] font-bold text-sm md:text-base">Close</span>
-                <span className="text-[#333] font-medium text-sm md:text-base">6:00 PM</span>
+                <span className="text-[#333] font-medium text-sm md:text-base">4:00 PM</span>
               </div>
             </div>
 
@@ -131,23 +131,18 @@ export default function PlaySessionsPage() {
           <div className="bg-[#dcebd7] rounded-[30px] p-6 md:p-10 shadow-sm">
             <ul className="divide-y divide-[#7BAE74]/30">
               <li className="flex justify-between items-center py-4 md:py-5">
-                <span className="text-[#333] font-medium text-sm md:text-lg">Baby Ticket: for children 0-12 months (under 1 year old)</span>
-                <span className="text-[#333] font-bold text-base md:text-xl">£9.50</span>
-              </li>
-              <li className="flex justify-between items-center py-4 md:py-5">
-                <span className="text-[#333] font-medium text-sm md:text-lg">Toddler Ticket: for children 1 - 5 years old</span>
-                <span className="text-[#333] font-bold text-base md:text-xl">£10.50</span>
+                <span className="text-[#333] font-medium text-sm md:text-lg">1 adult 1 child</span>
+                <span className="text-[#333] font-bold text-base md:text-xl">£7.00</span>
               </li>
               <li className="flex justify-between items-center py-4 md:py-5">
                 <span className="text-[#333] font-medium text-sm md:text-lg">Extra adult</span>
-                <span className="text-[#333] font-bold text-base md:text-xl">£6.00</span>
+                <span className="text-[#333] font-bold text-base md:text-xl">£3.00</span>
+              </li>
+              <li className="flex justify-between items-center py-4 md:py-5">
+                <span className="text-[#333] font-medium text-sm md:text-lg">Extra child</span>
+                <span className="text-[#333] font-bold text-base md:text-xl">£4.00</span>
               </li>
             </ul>
-            <div className="mt-8 pt-6 border-t border-[#7BAE74]/30">
-              <p className="text-[#333] text-sm md:text-base font-semibold leading-relaxed">
-                Bundle Ticket Offer: When a Baby Ticket and a Toddler Ticket are purchased together in the same booking, the Baby Ticket will automatically be discounted at checkout.
-              </p>
-            </div>
           </div>
         </section>
       </div>
