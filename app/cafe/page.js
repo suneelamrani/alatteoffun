@@ -66,7 +66,9 @@ export default function CafePage() {
             WHILE THE KIDS ARE EXPLORING, YOU CAN CATCH UP WITH FRIENDS, MAKE NEW CONNECTIONS IN THE COMMUNITY.
           </p>
           <p className="text-[#333] text-xs md:text-sm font-semibold max-w-4xl mx-auto leading-relaxed">
-            Please note: For the safety of our guests and staff, we only take online bookings and do not handle cash in our café. This helps us maintain a secure environment for everyone. Thank you for your understanding, and we can't wait to welcome you soon.
+            Please note: We accept both cash and card payments at our café. For
+            bookings, please use our online booking system. We look forward to
+            welcoming you soon!
           </p>
         </section>
 
