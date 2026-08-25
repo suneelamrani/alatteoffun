@@ -66,7 +66,7 @@ export default function PartyTimePage() {
             PARTY PACKAGES
           </h3>
           <p className="text-[#333] text-sm md:text-base font-semibold mb-10">
-            Capacity for all party packages is limited to 20 adults and 30 children only.
+            Capacity for all party packages is limited to 20 children only.
           </p>
 
           <h3 className="text-[#7BAE74] text-xl md:text-2xl font-bold tracking-wide uppercase leading-[1.6] mb-4">
@@ -74,10 +74,7 @@ export default function PartyTimePage() {
           </h3>
           <div className="text-[#333] text-sm md:text-base font-semibold space-y-4 max-w-3xl mx-auto">
             <p>
-              Private Party sessions are only available at 9:30 am on Saturdays, Sundays, and during school holiday weekdays.
-            </p>
-            <p>
-              Exclusive Private Party sessions are available from 3:00 pm to 5:00 pm on Saturdays, Sundays, and during school holidays.
+              Party times are either 9:30–11:30 AM or 2–4 PM.
             </p>
             <p>
               We can't wait to host your special celebrations!
@@ -90,114 +87,38 @@ export default function PartyTimePage() {
 
         {/* Packages Grid */}
         <section className="max-w-300 mx-auto w-full mb-20 md:mb-28">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-10">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-10">
 
-            {/* Classic Party */}
+            {/* Gold Party */}
             <div className="bg-[#FDEBD9] rounded-[40px] pt-12 pb-10 px-8 shadow-sm relative flex flex-col h-full">
-              <h4 className="text-[#7BAE74] text-[35px] leading-[1] font-normal uppercase mb-8 text-center">CLASSIC<br />PARTY</h4>              <ul className="space-y-4 text-[#333] font-medium text-sm md:text-base flex-grow mb-8">
-                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" /> 1 hour 15 minutes exclusive hire</li>
+              <h4 className="text-[#7BAE74] text-[35px] leading-[1] font-normal uppercase mb-8 text-center">GOLD</h4>
+              <ul className="space-y-4 text-[#333] font-medium text-sm md:text-base flex-grow mb-8">
+                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" /> 2 hour hire</li>
+                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" /> Up to 20 children</li>
                 <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" />
                   <div>
-                    90 minutes for play<br />
-                    <span className="text-xs text-gray-500">We specialise in play areas for under 5s<br />Open for everyone yet private exclusive<br />to those who have made a booking!</span>
+                    Hot Platter: Pizza, Fish Fingers or Chicken Nuggets<br />
+                    <span className="text-xs text-gray-500">or Cold Platter: Sandwiches or bagels — Ham, Cheese, Tuna or Jam</span>
                   </div>
                 </li>
-                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" />
-                  <div>
-                    Takeaway snack boxes for the children<br />
-                    <span className="text-xs text-gray-500">Sandwich or bagel with crisps or fruit,<br />veggies, or even cake/cupcake option</span>
-                  </div>
-                </li>
-                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" /> Unlimited juice for children</li>
-                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" /> 20 children & 20 adults</li>
-                <li className="flex items-start"><FaRegCheckCircle className="text-[#D93838] mt-1 mr-3 flex-shrink-0" /> Party bags for each child</li>
-                <li className="flex items-start"><FaRegCheckCircle className="text-[#D93838] mt-1 mr-3 flex-shrink-0" />
-                  <div>
-                    Plates, napkins, and cups <br /><span className="text-xs text-gray-500">(please let us know of theme)</span>
-                  </div>
-                </li>
-                <li className="flex items-start"><FaRegCheckCircle className="text-[#D93838] mt-1 mr-3 flex-shrink-0" />
-                  <div>
-                    Themed balloon to take home <br /><span className="text-xs text-gray-500">(please let us know of theme)</span>
-                  </div>
-                </li>
-                <li className="flex items-start"><FaRegCheckCircle className="text-[#D93838] mt-1 mr-3 flex-shrink-0" /> Café remains open for parents</li>
-                <li className="flex items-start"><FaRegCheckCircle className="text-[#D93838] mt-1 mr-3 flex-shrink-0" />
-                  <div>
-                    Balloon arch <br /><span className="text-xs text-gray-500">See all arch colours</span>
-                  </div>
-                </li>
-                <li className="flex items-start"><FaRegCheckCircle className="text-[#D93838] mt-1 mr-3 flex-shrink-0" /> 4ft number lights</li>
+                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" /> Platter of chips</li>
+                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" /> Fruit platter</li>
+                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" /> Unlimited squash and water for the children</li>
               </ul>
             </div>
 
             {/* Deluxe Party */}
             <div className="bg-[#e9f1fa] rounded-[40px] pt-12 pb-10 px-8 shadow-sm relative flex flex-col h-full mt-12 md:mt-0">
-              <h4 className="text-[#7BAE74] text-[35px] leading-[1] font-normal uppercase mb-8 text-center">DELUXE<br />PARTY</h4>
-
+              <h4 className="text-[#7BAE74] text-[35px] leading-[1] font-normal uppercase mb-8 text-center">DELUXE</h4>
               <ul className="space-y-4 text-[#333] font-medium text-sm md:text-base flex-grow mb-8">
-                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" /> 2 hour exclusive hire</li>
-                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" /> 90 minutes of play, followed by 30 minutes for lunch</li>
-                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" />
-                  <div>
-                    4 party platters <br /><span className="text-xs text-gray-500">(please let us know)</span>
-                  </div>
-                </li>
-                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" /> Unlimited juice for children</li>
-                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" /> 30 children & 30 adults</li>
+                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" /> 2 hour hire</li>
+                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" /> Up to 20 children</li>
+                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" /> Cold & hot platter</li>
+                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" /> Platter of chips</li>
+                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" /> Fruit platter</li>
+                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" /> Balloon arch & themed tableware</li>
                 <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" /> Party bags for each child</li>
-                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" />
-                  <div>
-                    Plates, napkins, and cups <br /><span className="text-xs text-gray-500">(please let us know of theme)</span>
-                  </div>
-                </li>
-                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" />
-                  <div>
-                    Themed balloon to take home <br /><span className="text-xs text-gray-500">(please let us know of theme)</span>
-                  </div>
-                </li>
-                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" /> Café remains open</li>
-                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" />
-                  <div>
-                    Balloon arch <br /><span className="text-xs text-gray-500">See all arch colours</span>
-                  </div>
-                </li>
-                <li className="flex items-start"><FaRegCheckCircle className="text-[#D93838] mt-1 mr-3 flex-shrink-0" /> 4ft number light</li>
-              </ul>
-            </div>
-
-            {/* Premium Party */}
-            <div className="bg-[#F5F0E8] rounded-[40px] pt-12 pb-10 px-8 shadow-sm relative flex flex-col h-full mt-12 md:mt-0">
-              <h4 className="text-[#7BAE74] text-[35px] leading-[1] font-normal uppercase mb-8 text-center">PREMIUM<br />PARTY</h4>
-
-              <ul className="space-y-4 text-[#333] font-medium text-sm md:text-base flex-grow mb-8">
-                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" /> 2 hour exclusive hire</li>
-                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" /> 90 minutes of play, followed by 30 minutes for lunch</li>
-                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" />
-                  <div>
-                    6 party platters <br /><span className="text-xs text-gray-500">(please let us know)</span>
-                  </div>
-                </li>
-                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" /> Unlimited juice for children</li>
-                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" /> 30 children & 30 adults</li>
-                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" /> Party bags for each child</li>
-                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" />
-                  <div>
-                    Plates, napkins, and cups <br /><span className="text-xs text-gray-500">(please let us know of theme)</span>
-                  </div>
-                </li>
-                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" />
-                  <div>
-                    Themed balloon to take home <br /><span className="text-xs text-gray-500">(please let us know of theme)</span>
-                  </div>
-                </li>
-                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" /> Café remains open</li>
-                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" />
-                  <div>
-                    Balloon arch <br /><span className="text-xs text-gray-500">See all arch colours</span>
-                  </div>
-                </li>
-                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" /> 4ft number light</li>
+                <li className="flex items-start"><FaRegCheckCircle className="text-[#7BAE74] mt-1 mr-3 flex-shrink-0" /> Unlimited squash and water for the children</li>
               </ul>
             </div>
 

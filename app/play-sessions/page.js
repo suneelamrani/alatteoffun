@@ -62,12 +62,10 @@ export default function PlaySessionsPage() {
           </h2>
           <img src="/assets/hero-swiggle.png" alt="squiggly line" className="h-3 md:h-4 mx-auto mb-10" />
 
-          <h3 className="text-[#7BAE74] text-lg md:text-xl max-w-2xl mx-auto font-bold tracking-wide uppercase leading-[1.6] mb-4">
+          <h3 className="text-[#7BAE74] text-lg md:text-xl max-w-2xl mx-auto font-bold tracking-wide uppercase leading-[1.6] mb-8">
             AT ALATTEOFFUN PLAY CAFÉ, WE OFFER A VARIETY OF PLAY SESSIONS TAILORED TO MEET YOUR NEEDS
           </h3>
-          <p className="text-[#333] text-sm md:text-base font-semibold mb-8">
-            Weekdays: 90 minutes. <br /> Weekend: 120 minutes.
-          </p>
+         
 
           <Link href="https://alatteoffun.touchtakeaway.net/" className="text-[#27500A] text-sm md:text-base leading-[1.5em] font-semibold bg-[#f0c4de] rounded-full inline-flex items-center py-3.5 px-8 transition-transform duration-200 hover:scale-105 shadow-sm mx-auto">
             Book now <FaArrowRight className="ml-2.5" />
@@ -90,7 +88,7 @@ export default function PlaySessionsPage() {
               </div>
               <div className="flex justify-between items-center">
                 <span className="text-[#333] font-bold text-sm md:text-base">Close</span>
-                <span className="text-[#333] font-medium text-sm md:text-base">6:00 PM</span>
+                <span className="text-[#333] font-medium text-sm md:text-base">5:30 PM</span>
               </div>
             </div>
 
@@ -103,7 +101,7 @@ export default function PlaySessionsPage() {
               </div>
               <div className="flex justify-between items-center">
                 <span className="text-[#333] font-bold text-sm md:text-base">Close</span>
-                <span className="text-[#333] font-medium text-sm md:text-base">4:00 PM</span>
+                <span className="text-[#333] font-medium text-sm md:text-base">3:30 PM</span>
               </div>
             </div>
 
@@ -116,7 +114,7 @@ export default function PlaySessionsPage() {
               </div>
               <div className="flex justify-between items-center">
                 <span className="text-[#333] font-bold text-sm md:text-base">Close</span>
-                <span className="text-[#333] font-medium text-sm md:text-base">4:00 PM</span>
+                <span className="text-[#333] font-medium text-sm md:text-base">3:30 PM</span>
               </div>
             </div>
 
@@ -134,10 +132,10 @@ export default function PlaySessionsPage() {
                 <span className="text-[#333] font-medium text-sm md:text-lg">1 adult 1 child</span>
                 <span className="text-[#333] font-bold text-base md:text-xl">£7.00</span>
               </li>
-              <li className="flex justify-between items-center py-4 md:py-5">
+              {/* <li className="flex justify-between items-center py-4 md:py-5">
                 <span className="text-[#333] font-medium text-sm md:text-lg">Extra adult</span>
                 <span className="text-[#333] font-bold text-base md:text-xl">£3.00</span>
-              </li>
+              </li> */}
               <li className="flex justify-between items-center py-4 md:py-5">
                 <span className="text-[#333] font-medium text-sm md:text-lg">Extra child</span>
                 <span className="text-[#333] font-bold text-base md:text-xl">£4.00</span>
