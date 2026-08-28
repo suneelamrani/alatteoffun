@@ -86,7 +86,7 @@ export default function PartyTimePage() {
         </section>
 
         {/* Packages Grid */}
-        <section className="max-w-300 mx-auto w-full mb-20 md:mb-28">
+        <section className="max-w-300 mx-auto w-full">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-10">
 
             {/* Gold Party */}
@@ -122,36 +122,6 @@ export default function PartyTimePage() {
               </ul>
             </div>
 
-          </div>
-        </section>
-
-        <section>
-          <div className="max-w-300 w-full mx-auto md:px-3.75">
-            <div
-              className="rounded-[34px] overflow-hidden py-6 md:py-8.75 w-full px-5 md:px-11.25 flex flex-col md:flex-row justify-between items-start md:items-center"
-              style={{
-                backgroundImage: "url('/assets/book-banner-min.jpg')",
-                backgroundPosition: "center center",
-                backgroundSize: "cover",
-              }}
-            >
-              <div className="max-w-157.5 w-full">
-                <h2 className="text-white mb-4 text-4xl md:text-5xl leading-[0.9] font-normal uppercase tracking-[0.01em]">
-                  Local Business Hire
-                </h2>
-
-                <p className="text-base text-white leading-[1.6] font-semibold">
-                  Are you a local business? Get an exclusive 20% discount on venue hire!
-                </p>
-              </div>
-
-              <Link
-                href="https://alatteoffun.touchtakeaway.net/"
-                className="text-[#27500A] text-lg leading-[1.5em] font-semibold bg-[#f0c4de] rounded-full flex items-center py-3.75 px-7.25 transition-transform duration-200 hover:scale-105"
-              >
-                Book Now <FaArrowRight className="ml-2.5" />
-              </Link>
-            </div>
           </div>
         </section>
       </div>
